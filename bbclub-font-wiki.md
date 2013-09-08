@@ -1,5 +1,7 @@
 Welcome to the bbclub-font wiki!
 
+To see how to use it, see the project github pages at <http://daigofuji.github.io/bbclub-font/>
+
 If you are using it, please add it here: <https://github.com/daigofuji/bbclub-font/wiki/Sites-using-bbclub-font>
 
 
